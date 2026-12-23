@@ -6,6 +6,7 @@ Before that I did a Ph.D. in EECS at the University of Michigan, building genera
 
 **Side projects**
 
+- [belief-state-geometry](https://github.com/hojaeklee/belief-state-geometry): reproducing Shai et al. (NeurIPS 2024) on belief state geometry in transformer residual streams (in progress)
 - [modern_deconvnet](https://github.com/hojaeklee/modern_deconvnet): Zeiler & Fergus's DeconvNet visualizations, reproduced in modern PyTorch
 
 📝 [hojaeklee.github.io](https://hojaeklee.github.io)
